@@ -1,0 +1,382 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-banner",
+      "description": "Modelo de belleza con maquillaje artístico y luminoso",
+      "imageUrl": "https://images.unsplash.com/photo-1581182815808-b6eb627a8798?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWF1dHklMjBtb2RlbHxlbnwwfHx8fDE3NjI2NDcwMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beauty model"
+    },
+    {
+      "id": "collection-new-arrivals",
+      "description": "Varios productos de maquillaje nuevos sobre una superficie elegante",
+      "imageUrl": "https://images.unsplash.com/photo-1620464003293-89b62c451636?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYWtldXAlMjBwcm9kdWN0c3xlbnwwfHx8fDE3NjIxMjMzMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup products"
+    },
+    {
+      "id": "collection-best-sellers",
+      "description": "Una mano sosteniendo un labial popular y lujoso",
+      "imageUrl": "https://images.unsplash.com/photo-1631214499883-47ef353c0372?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGlwc3RpY2slMjBoYW5kfGVufDB8fHx8MTc2MjY0NzAxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lipstick hand"
+    },
+    {
+      "id": "collection-on-sale",
+      "description": "Productos de maquillaje con una etiqueta de descuento",
+      "imageUrl": "https://images.unsplash.com/photo-1512496015851-a90137ba0a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBzYWxlfGVufDB8fHx8MTc2MjEyMzQ1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup sale"
+    },
+    {
+      "id": "deal-of-the-day-product",
+      "description": "Un kit de maquillaje de edición limitada en una caja atractiva",
+      "imageUrl": "https://images.unsplash.com/photo-1599948128339-e593b49527e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBraXR8ZW58MHx8fHwxNzYyMTIzNDg3fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup kit"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Retrato de una clienta sonriente con un maquillaje impecable",
+      "imageUrl": "https://images.unsplash.com/photo-1581023158334-2a3c0369c07c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXBweSUyMGN1c3RvbWVyJTIwbWFrZXVwfGVufDB8fHx8MTc2MjEyMzYyOXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy customer"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Retrato de otro cliente satisfecho",
+      "imageUrl": "https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWlsaW5nJTIwZmFjZXxlbnwwfHx8fDE3NjE5NzQ5Mzd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling face"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Clienta usando un producto de maquillaje que compró",
+      "imageUrl": "https://images.unsplash.com/photo-1597589827317-4c6d6e0a90bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiZWF1dHklMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxMjM4MjB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "beauty portrait"
+    },
+    {
+      "id": "product-1",
+      "description": "Paleta de sombras de ojos colorida",
+      "imageUrl": "https://images.unsplash.com/photo-1581273154768-0a9a16887d2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxleWVzaGFkb3clMjBwYWxldHRlfGVufDB8fHx8MTc2MjU1NjI0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "eyeshadow palette"
+    },
+    {
+      "id": "product-2",
+      "description": "Botella de base de maquillaje con una muestra",
+      "imageUrl": "https://images.unsplash.com/photo-1550281378-521929a11c42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYWtldXAlMjBmb3VuZGF0aW9ufGVufDB8fHx8MTc2MjY1NjU3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup foundation"
+    },
+    {
+      "id": "product-3",
+      "description": "Varios labiales líquidos mate",
+      "imageUrl": "https://images.unsplash.com/photo-1512495967160-4e815a64fba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaXF1aWQlMjBsaXBzdGlja3xlbnwwfHx8fDE3NjI2NTY1Nzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "liquid lipstick"
+    },
+    {
+      "id": "product-4",
+      "description": "Iluminador en polvo brillante",
+      "imageUrl": "https://images.unsplash.com/photo-1690214392595-297a43d5b6f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBoaWdobGlnaHRlcnxlbnwwfHx8fDE3NjI2NTY1Nzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup highlighter"
+    },
+    {
+      "id": "product-5",
+      "description": "Tubo de máscara de pestañas con cepillo",
+      "imageUrl": "https://images.unsplash.com/photo-1594059743055-3d52de45dc27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYXNjYXJhJTIwdHViZXxlbnwwfHx8fDE3NjI2NTY1Nzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "mascara tube"
+    },
+    {
+      "id": "product-6",
+      "description": "Set de brochas de maquillaje de color rosa y dorado",
+      "imageUrl": "https://images.unsplash.com/photo-1600228390270-970186129936?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWtldXAlMjBicnVzaGVzfGVufDB8fHx8MTc2MjY1NjU3OXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup brushes"
+    },
+    {
+      "id": "product-7",
+      "description": "Delineador líquido negro",
+      "imageUrl": "https://images.unsplash.com/photo-1631214499031-6845d10b7694?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxleWVsaW5lcnxlbnwwfHx8fDE3NjI2NTY1Nzh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "eyeliner"
+    },
+    {
+      "id": "product-8",
+      "description": "Colorete en crema en un compacto",
+      "imageUrl": "https://images.unsplash.com/photo-1687716432563-2f04385e3d57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibHVzaCUyMG1ha2V1cHxlbnwwfHx8fDE3NjI2NTY1Nzl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "blush makeup"
+    },
+    {
+      "id": "product-9",
+      "description": "Botella de spray fijador de maquillaje",
+      "imageUrl": "https://images.unsplash.com/photo-1760011143524-aa44d68f577e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZXR0aW5nJTIwc3ByYXl8ZW58MHx8fHwxNzYyNjU2NTc4fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "setting spray"
+    },
+    {
+      "id": "product-10",
+      "description": "Brillo de labios brillante",
+      "imageUrl": "https://images.unsplash.com/photo-1631214524049-0ebbbe6d81aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaXAlMjBnbG9zc3xlbnwwfHx8fDE3NjI1OTc1NDR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "lip gloss"
+    },
+    {
+      "id": "product-11",
+      "description": "Esponja de maquillaje rosa",
+      "imageUrl": "https://images.unsplash.com/photo-1737014892220-4123c7e020a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWtldXAlMjBzcG9uZ2V8ZW58MHx8fHwxNzYyNjU2NTc4fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup sponge"
+    },
+    {
+      "id": "product-12",
+      "description": "Bálsamo limpiador en un tarro",
+      "imageUrl": "https://images.unsplash.com/photo-1686998424052-0628b670f7fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjbGVhbnNpbmclMjBiYWxtfGVufDB8fHx8MTc2MjY1NjU3OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "cleansing balm"
+    },
+    {
+      "id": "blog-1",
+      "description": "Maquillaje de verano vibrante",
+      "imageUrl": "https://images.unsplash.com/photo-1597953285124-9fbb3c7b7468?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdW1tZXIlMjBtYWtldXB8ZW58MHx8fHwxNzYyMTI0NjQwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer makeup"
+    },
+    {
+      "id": "blog-2",
+      "description": "Ojo ahumado oscuro y dramático",
+      "imageUrl": "https://images.unsplash.com/photo-1616091063614-42f36f45e683?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbW9rZXklMjBleWV8ZW58MHx8fHwxNzYyMTI0Njc2fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "smokey eye"
+    },
+    {
+      "id": "blog-3",
+      "description": "Conejo blanco con productos de belleza",
+      "imageUrl": "https://images.unsplash.com/photo-1620916566392-5a51c6e6415a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcnVlbHR5JTIwZnJlZSUyMGJlYXV0eXxlbnwwfHx8fDE3NjIxMjQ3MTN8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "cruelty-free beauty"
+    },
+    {
+      "id": "product-1-alt-1",
+      "description": "Muestra de paleta de sombras de ojos en un brazo",
+      "imageUrl": "https://images.unsplash.com/photo-1599849503467-f24522c0696a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBzd2F0Y2hlc3xlbnwwfHx8fDE3NjIxMjQ4MjN8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup swatches"
+    },
+    {
+      "id": "product-1-alt-2",
+      "description": "Paleta de sombras de ojos abierta mostrando colores",
+      "imageUrl": "https://images.unsplash.com/photo-1583241401347-3a8335a7b680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWtldXAlMjBwYWxldHRlfGVufDB8fHx8MTc2MjEyMzkzNnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup palette"
+    },
+    {
+      "id": "product-1-alt-3",
+      "description": "Modelo usando la paleta de sombras de ojos 'Sunset Dream'",
+      "imageUrl": "https://images.unsplash.com/photo-1605346452292-6d1a4a490e1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxleWVzaGFkb3clMjBsb29rfGVufDB8fHx8MTc2MjEyNDg5Nnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "eyeshadow look"
+    },
+    {
+      "id": "product-2-alt-1",
+      "description": "Muestras de diferentes tonos de base de maquillaje",
+      "imageUrl": "https://images.unsplash.com/photo-1607968545598-a15d5d67a149?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWtldXAlMjBmb3VuZGF0aW9ufGVufDB8fHx8MTc2MjEyNDA2MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "foundation shades"
+    },
+    {
+      "id": "product-2-alt-2",
+      "description": "Modelo con base de maquillaje 'Flawless Skin' aplicada",
+      "imageUrl": "https://images.unsplash.com/photo-1621784564114-6eea05b89863?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbGF3bGVzcyUyMHNraW58ZW58MHx8fHwxNzYyMTI0OTc4fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "flawless skin"
+    },
+    {
+      "id": "product-2-alt-3",
+      "description": "Botellas de base de maquillaje en una fila",
+      "imageUrl": "https://images.unsplash.com/photo-1620916566411-d0b8f49745b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYWtldXAlMjBmb3VuZGF0aW9ufGVufDB8fHx8MTc2MjEyNDA2MHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "foundation bottles"
+    },
+    {
+      "id": "product-3-alt-1",
+      "description": "Muestras de labiales líquidos en un brazo",
+      "imageUrl": "https://images.unsplash.com/photo-1603542540932-353907a73108?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXBzdGljayUyMHN3YXRjaGVzfGVufDB8fHx8MTc2MjEyNTA5Mnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "lipstick swatches"
+    },
+    {
+      "id": "product-3-alt-2",
+      "description": "Modelo usando el labial líquido 'Rojo Pasión'",
+      "imageUrl": "https://images.unsplash.com/photo-1595184221086-b32f0535355e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWQlMjBsaXBzJTIwbWFrZXVwfGVufDB8fHx8MTc2MjEyNTExM3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "red lips"
+    },
+    {
+      "id": "product-3-alt-3",
+      "description": "Primer plano del aplicador de labial líquido",
+      "imageUrl": "https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXBzdGljayUyMHdhbmR8ZW58MHx8fHwxNzYyMTI1MTYxfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "lipstick wand"
+    },
+    {
+      "id": "product-4-alt-1",
+      "description": "Muestra de iluminador en la piel",
+      "imageUrl": "https://images.unsplash.com/photo-1616091063605-e69a59a7f34f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoaWdobGlnaHRlciUyMHN3YXRjaHxlbnwwfHx8fDE3NjIxMjUyMTB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "highlighter swatch"
+    },
+    {
+      "id": "product-4-alt-2",
+      "description": "Modelo con iluminador 'Glow Queen' en los pómulos",
+      "imageUrl": "https://images.unsplash.com/photo-1615911438903-88891515a855?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnbG93aW5nJTIwc2tpbnxlbnwwfHx8fDE3NjIxMjUyNDh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "glowing skin"
+    },
+    {
+      "id": "product-4-alt-3",
+      "description": "Iluminador en polvo compacto abierto",
+      "imageUrl": "https://images.unsplash.com/photo-1583241401347-3a8335a7b680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBjb21wYWN0fGVufDB8fHx8MTc2MjEyNTI4N3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup compact"
+    },
+    {
+      "id": "product-5-alt-1",
+      "description": "Primer plano de un ojo con máscara de pestañas 'Lash Lift' aplicada",
+      "imageUrl": "https://images.unsplash.com/photo-1602233158242-3ba0ac4d2167?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNjYXJhJTIwZXllfGVufDB8fHx8MTc2MjEyNTM2Mnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "mascara eye"
+    },
+    {
+      "id": "product-5-alt-2",
+      "description": "Comparación de pestañas con y sin máscara",
+      "imageUrl": "https://images.unsplash.com/photo-1596704017323-e918a235b2b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNjYXJhJTIwd2FuZHxlbnwwfHx8fDE3NjIxMjU0MDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "mascara wand"
+    },
+    {
+      "id": "product-5-alt-3",
+      "description": "Tubo de máscara de pestañas 'Lash Lift'",
+      "imageUrl": "https://images.unsplash.com/photo-1512207128-54de5c024d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXNjYXJhJTIwcHJvZHVjdHxlbnwwfHx8fDE3NjIxMjU0MzN8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "mascara product"
+    },
+    {
+      "id": "product-6-alt-1",
+      "description": "Primer plano de las cerdas de las brochas de maquillaje",
+      "imageUrl": "https://images.unsplash.com/photo-1526947425960-945c6e72858f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWtldXAlMjBicnVzaGVzfGVufDB8fHx8MTc2MjEyNDI4OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "brush bristles"
+    },
+    {
+      "id": "product-6-alt-2",
+      "description": "Brochas de maquillaje dispuestas artísticamente",
+      "imageUrl": "https://images.unsplash.com/photo-1557205364-0d35422d3588?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWtldXAlMjBicnVzaGVzfGVufDB8fHx8MTc2MjEyNDI4OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup layout"
+    },
+    {
+      "id": "product-6-alt-3",
+      "description": "Mano usando una brocha de maquillaje para aplicar polvo",
+      "imageUrl": "https://images.unsplash.com/photo-1617225191316-24a9197c36a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBhcHBsaWNhdGlvbnxlbnwwfHx8fDE3NjIxMjU2MDZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup application"
+    },
+    {
+      "id": "product-7-alt-1",
+      "description": "Línea de delineador perfecta dibujada en un brazo",
+      "imageUrl": "https://images.unsplash.com/photo-1625243160253-1cbfb95a894a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxleWVsaW5lciUyMHN3YXRjaHxlbnwwfHx8fDE3NjIxMjU2NjF8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "eyeliner swatch"
+    },
+    {
+      "id": "product-7-alt-2",
+      "description": "Modelo con un delineado de ojo de gato perfecto",
+      "imageUrl": "https://images.unsplash.com/photo-1616091063614-42f36f45e683?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXQlMjBleWUlMjBtYWtldXB8ZW58MHx8fHwxNzYyMTI1NzExfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "cat-eye makeup"
+    },
+    {
+      "id": "product-7-alt-3",
+      "description": "Primer plano de la punta del delineador líquido",
+      "imageUrl": "https://images.unsplash.com/photo-1607968545624-a5495e865582?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaGFycCUyMGV5ZWxpbmVyfGVufDB8fHx8MTc2MjEyNTc1NHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "sharp eyeliner"
+    },
+    {
+      "id": "product-8-alt-1",
+      "description": "Muestras de colorete en crema 'Cheek Pop'",
+      "imageUrl": "https://images.unsplash.com/photo-1616091063605-e69a59a7f34f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibHVzaCUyMHN3YXRjaGVzfGVufDB8fHx8MTc2MjEyNTgwMHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "blush swatches"
+    },
+    {
+      "id": "product-8-alt-2",
+      "description": "Modelo con un rubor natural de colorete en crema",
+      "imageUrl": "https://images.unsplash.com/photo-1594744801643-9b981e43b1a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuYXR1cmFsJTIwYmx1c2h8ZW58MHx8fHwxNzYyMTI1ODQwfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "natural blush"
+    },
+    {
+      "id": "product-8-alt-3",
+      "description": "Colorete en crema en un compacto abierto",
+      "imageUrl": "https://images.unsplash.com/photo-1620916566399-5fef6a52b12f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcmVhbSUyMGJsdXNofGVufDB8fHx8MTc2MjEyNTg5MXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "cream blush"
+    },
+    {
+      "id": "product-9-alt-1",
+      "description": "Modelo rociando spray fijador en su rostro",
+      "imageUrl": "https://images.unsplash.com/photo-1556760544-463474a21b3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWtldXAlMjBzcHJheXxlbnwwfHx8fDE3NjIxMjU5NDR8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup spray"
+    },
+    {
+      "id": "product-9-alt-2",
+      "description": "Maquillaje de aspecto fresco que dura todo el día",
+      "imageUrl": "https://images.unsplash.com/photo-1531750143322-68a0a9d02347?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMG1ha2V1cHxlbnwwfHx8fDE3NjIxMjYwMDJ8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh makeup"
+    },
+    {
+      "id": "product-9-alt-3",
+      "description": "Botella de spray fijador sobre un fondo limpio",
+      "imageUrl": "https://images.unsplash.com/photo-1631732318043-6c82a173d1f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzZXR0aW5nJTIwc3ByYXl8ZW58MHx8fHwxNzYyMTI0NDQzfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "setting spray"
+    },
+    {
+      "id": "product-10-alt-1",
+      "description": "Muestras de brillo de labios en un brazo",
+      "imageUrl": "https://images.unsplash.com/photo-1601051296667-1d37e96d7fd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnbG9zcyUyMHN3YXRjaGVzfGVufDB8fHx8MTc2MjEyNjA5Mnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "gloss swatches"
+    },
+    {
+      "id": "product-10-alt-2",
+      "description": "Modelo con labios brillantes y voluminosos",
+      "imageUrl": "https://images.unsplash.com/photo-1615510520287-63bc54117834?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnbG9zc3klMjBsaXBzfGVufDB8fHx8MTc2MjEyNjEyNHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "glossy lips"
+    },
+    {
+      "id": "product-10-alt-3",
+      "description": "Primer plano de un tubo de brillo de labios",
+      "imageUrl": "https://images.unsplash.com/photo-1603542540932-353907a73108?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsaXAlMjBnbG9zc3xlbnwwfHx8fDE3NjIxMjQ0ODh8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "lip gloss"
+    },
+    {
+      "id": "product-11-alt-1",
+      "description": "Esponja de maquillaje húmeda y expandida",
+      "imageUrl": "https://images.unsplash.com/photo-1562215206-a81d401a4811?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWtldXAlMjBzcG9uZ2V8ZW58MHx8fHwxNzYyMTI0NTE4fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "blending sponge"
+    },
+    {
+      "id": "product-11-alt-2",
+      "description": "Aplicación de base de maquillaje con la esponja",
+      "imageUrl": "https://images.unsplash.com/photo-1590432328504-358a9eb3b123?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBibGVuZGVyfGVufDB8fHx8MTc2MjEyNjI2Mnww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "beauty blender"
+    },
+    {
+      "id": "product-11-alt-3",
+      "description": "Esponjas de maquillaje limpias y secas",
+      "imageUrl": "https://images.unsplash.com/photo-1580870197711-be84c784c688?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWtldXAlMjBzcG9uZ2V8ZW58MHx8fHwxNzYyMTI0NTE4fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "makeup sponges"
+    },
+    {
+      "id": "product-12-alt-1",
+      "description": "Textura del bálsamo limpiador",
+      "imageUrl": "https://images.unsplash.com/photo-1608248579422-9233a41e2f97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGVhbnNlciUyMHRleHR1cmV8ZW58MHx8fHwxNzYyMTI2MzYyfDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "cleanser texture"
+    },
+    {
+      "id": "product-12-alt-2",
+      "description": "Persona usando el bálsamo limpiador en su rostro",
+      "imageUrl": "https://images.unsplash.com/photo-1600959051862-211a7f2a1a74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYWNlJTIwY2xlYW5zaW5nfGVufDB8fHx8MTc2MjEyNjM5OHww&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "face cleansing"
+    },
+    {
+      "id": "product-12-alt-3",
+      "description": "Bálsamo limpiador con ingredientes naturales",
+      "imageUrl": "https://images.unsplash.com/photo-1618321382405-b65aa7051b9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWxtJTIwcHJvZHVjdHxlbnwwfHx8fDE3NjIxMjY0NDB8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "balm product"
+    },
+    {
+      "id": "hero-skincare",
+      "description": "Mujer lavándose la cara con un limpiador espumoso",
+      "imageUrl": "https://images.unsplash.com/photo-1761718209835-c8586b7dcac0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmYWNlJTIwY2xlYW5zaW5nfGVufDB8fHx8MTc2MjY0NzAxN3ww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "face cleansing"
+    },
+    {
+      "id": "k-beauty-1",
+      "description": "Modelo asiática con piel luminosa y maquillaje natural, mostrando productos de belleza coreana.",
+      "imageUrl": "https://images.unsplash.com/photo-1610631363782-d2c31ea8de63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ay1iZWF1dHklMjBtb2RlbHxlbnwwfHx8fDE3NjI2NTY1Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "k-beauty model"
+    },
+    {
+      "id": "k-beauty-2",
+      "description": "Productos de belleza coreana (K-Beauty) sobre un fondo minimalista y limpio.",
+      "imageUrl": "https://images.unsplash.com/photo-1627260126103-f6299a5b39e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxrLWJlYXV0eSUyMHByb2R1Y3RzfGVufDB8fHx8MTc2MjY1NjU3OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "k-beauty products"
+    },
+    {
+      "id": "k-beauty-3",
+      "description": "Textura de un producto de K-Beauty, como un sérum o una crema, mostrando su calidad.",
+      "imageUrl": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWF1dHklMjBwcm9kdWN0fGVufDB8fHx8MTc2MjY1NjU3OHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "beauty product"
+    }
+  ]
+}

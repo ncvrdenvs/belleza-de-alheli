@@ -1,0 +1,241 @@
+
+import type { Product, Category, Testimonial } from '@/types/types';
+
+export const products: Product[] = [
+  {
+    id: 'prod_1',
+    name: 'Paleta de Sombras "Sunset Dream"',
+    description: 'Una paleta de 12 sombras de ojos ultrapigmentadas en tonos cálidos y vibrantes, inspirada en los atardeceres mágicos.',
+    category: 'Ojos',
+    brand: 'Belleza Radiante',
+    price: 45.00,
+    salePrice: 38.50,
+    rating: 4.8,
+    reviewCount: 152,
+    imageIds: ['product-1', 'product-1-alt-1', 'product-1-alt-2', 'product-1-alt-3'],
+    variants: [
+      { id: 'var_1_std', name: 'Estándar', color: 'Multicolor', size: '24g', stock: 50 },
+    ],
+    isNew: true,
+  },
+  {
+    id: 'prod_2',
+    name: 'Base de Maquillaje "Flawless Skin"',
+    description: 'Una base de cobertura media a completa con un acabado natural y luminoso. Dura hasta 24 horas sin necesidad de retoques.',
+    category: 'Rostro',
+    brand: 'Glamour Cosmetics',
+    skinType: ['Normal', 'Mixta', 'Grasa'],
+    price: 39.99,
+   5 rating: 4.9,
+    reviewCount: 230,
+    imageIds: ['product-2', 'product-2-alt-1', 'product-2-alt-2', 'product-2-alt-3'],
+    variants: [
+      { id: 'var_2_light', name: 'Light', color: 'Light', size: '30ml', stock: 40 },
+      { id: 'var_2_medium', name: 'Medium', color: 'Medium', size: '30ml', stock: 35 },
+      { id: 'var_2_tan', name: 'Tan', color: 'Tan', size: '30ml', stock: 30 },
+    ],
+  },
+  {
+    id: 'prod_3',
+    name: 'Labial Líquido Mate "Velvet Kiss"',
+    description: 'Un labial líquido de larga duración con un acabado mate aterciopelado que no reseca tus labios.',
+    category: 'Labios',
+    brand: 'Belleza Radiante',
+    price: 22.50,
+    rating: 4.7,
+    reviewCount: 188,
+    imageIds: ['product-3', 'product-3-alt-1', 'product-3-alt-2', 'product-3-alt-3'],
+    variants: [
+      { id: 'var_3_red', name: 'Rojo Pasión', color: 'Rojo Pasión', size: '5ml', stock: 60 },
+      { id: 'var_3_nude', name: 'Nude Clásico', color: 'Nude Clásico', size: '5ml', stock: 75 },
+      { id: 'var_3_pink', name: 'Rosa Delicado', color: 'Rosa Delicado', size: '5ml', stock: 70 },
+    ],
+    isNew: true,
+  },
+  {
+    id: 'prod_4',
+    name: 'Iluminador en Polvo "Glow Queen"',
+    description: 'Consigue un brillo celestial con este iluminador en polvo sedoso. Se difumina perfectamente en la piel para un acabado radiante.',
+    category: 'Rostro',
+    brand: 'Glamour Cosmetics',
+    skinType: ['Normal', 'Mixta', 'Grasa', 'Seca'],
+    price: 29.00,
+    rating: 4.9,
+    reviewCount: 195,
+    imageIds: ['product-4', 'product-4-alt-1', 'product-4-alt-2', 'product-4-alt-3'],
+    variants: [
+      { id: 'var_4_gold', name: 'Champagne Gold', color: 'Champagne Gold', size: '8g', stock: 45 },
+      { id: 'var_4_rose', name: 'Rose Gold', color: 'Rose Gold', size: '8g', stock: 55 },
+    ],
+  },
+  {
+    id: 'prod_5',
+    name: 'Máscara de Pestañas "Lash Lift"',
+    description: 'Volumen y longitud extremos en una sola pasada. Su fórmula a prueba de agua garantiza unas pestañas perfectas todo el día.',
+    category: 'Ojos',
+    brand: 'Belleza Radiante',
+    price: 25.00,
+    salePrice: 20.00,
+    rating: 4.6,
+    reviewCount: 210,
+    imageIds: ['product-5', 'product-5-alt-1', 'product-5-alt-2', 'product-5-alt-3'],
+    variants: [
+      { id: 'var_5_black', name: 'Negro Intenso', color: 'Negro Intenso', size: '10ml', stock: 80 },
+    ],
+  },
+  {
+    id: 'prod_6',
+    name: 'Set de Brochas Esenciales',
+    description: 'Un set de 7 brochas profesionales de fibras sintéticas ultrasuaves para rostro y ojos. Incluye estuche de viaje.',
+    category: 'Accesorios',
+    brand: 'Glamour Cosmetics',
+    price: 55.00,
+    rating: 4.8,
+    reviewCount: 135,
+    imageIds: ['product-6', 'product-6-alt-1', 'product-6-alt-2', 'product-6-alt-3'],
+    variants: [
+      { id: 'var_6_std', name: 'Set Completo', color: 'Rosa/Dorado', size: '7 piezas', stock: 40 },
+    ],
+    isNew: true,
+  },
+  {
+    id: 'prod_7',
+    name: 'Delineador Líquido "Ink Liner"',
+    description: 'Crea el delineado perfecto con este eyeliner de punta fina y fórmula de secado rápido que no se corre.',
+    category: 'Ojos',
+    brand: 'Belleza Radiante',
+    price: 19.99,
+    rating: 4.5,
+    reviewCount: 170,
+    imageIds: ['product-7', 'product-7-alt-1', 'product-7-alt-2', 'product-7-alt-3'],
+    variants: [
+      { id: 'var_7_black', name: 'Negro', color: 'Negro', size: '1.5ml', stock: 100 },
+    ],
+  },
+  {
+    id: 'prod_8',
+    name: 'Colorete en Crema "Cheek Pop"',
+    description: 'Un colorete en crema que se funde en la piel para un rubor natural y saludable. Fácil de aplicar con los dedos o una brocha.',
+    category: 'Rostro',
+    brand: 'Fenty Beauty',
+    skinType: ['Normal', 'Seca', 'Mixta'],
+    price: 24.00,
+    rating: 4.7,
+    reviewCount: 95,
+    imageIds: ['product-8', 'product-8-alt-1', 'product-8-alt-2', 'product-8-alt-3'],
+    variants: [
+      { id: 'var_8_peach', name: 'Melocotón', color: 'Melocotón', size: '5g', stock: 50 },
+      { id: 'var_8_berry', name: 'Frutos Rojos', color: 'Frutos Rojos', size: '5g', stock: 60 },
+    ],
+    isNew: true,
+  },
+  {
+    id: 'prod_9',
+    name: 'Spray Fijador "Stay All Day"',
+    description: 'Fija tu maquillaje por hasta 16 horas con este spray ligero que controla el brillo y mantiene tu look fresco.',
+    category: 'Rostro',
+    brand: 'The Ordinary',
+    skinType: ['Grasa', 'Mixta'],
+    price: 28.00,
+    rating: 4.6,
+    reviewCount: 140,
+    imageIds: ['product-9', 'product-9-alt-1', 'product-9-alt-2', 'product-9-alt-3'],
+    variants: [
+      { id: 'var_9_std', name: 'Estándar', color: 'Transparente', size: '100ml', stock: 70 },
+    ],
+  },
+  {
+    id: 'prod_10',
+    name: 'Brillo de Labios "Crystal Gloss"',
+    description: 'Un brillo de labios no pegajoso con un acabado de espejo y un toque de color. Hidrata y da volumen a tus labios.',
+    category: 'Labios',
+    brand: 'Fenty Beauty',
+    price: 18.00,
+    salePrice: 15.00,
+    rating: 4.7,
+    reviewCount: 115,
+    imageIds: ['product-10', 'product-10-alt-1', 'product-10-alt-2', 'product-10-alt-3'],
+    variants: [
+      { id: 'var_10_clear', name: 'Cristal', color: 'Cristal', size: '4ml', stock: 80 },
+      { id: 'var_10_shimmer', name: 'Champagne Shimmer', color: 'Champagne Shimmer', size: '4ml', stock: 65 },
+    ],
+  },
+  {
+    id: 'prod_11',
+    name: 'Esponja de Maquillaje "Perfect Blend"',
+    description: 'La herramienta definitiva para una aplicación de base impecable y sin rayas. Se expande al humedecerla.',
+    category: 'Accesorios',
+    brand: 'Glamour Cosmetics',
+    price: 15.00,
+    rating: 4.9,
+    reviewCount: 350,
+    imageIds: ['product-11', 'product-11-alt-1', 'product-11-alt-2', 'product-11-alt-3'],
+    variants: [
+      { id: 'var_11_std', name: 'Estándar', color: 'Rosa', size: '1 pieza', stock: 150 },
+    ],
+    isNew: true,
+  },
+  {
+    id: 'prod_12',
+    name: 'Bálsamo Limpiador "Melt Away"',
+    description: 'Un bálsamo limpiador que se transforma en aceite para derretir incluso el maquillaje más resistente, dejando la piel suave e hidratada.',
+    category: 'Cuidado de la Piel',
+    brand: 'CeraVe',
+    skinType: ['Sensible', 'Seca', 'Normal'],
+    price: 32.00,
+    rating: 4.8,
+    reviewCount: 98,
+    imageIds: ['product-12', 'product-12-alt-1', 'product-12-alt-2', 'product-12-alt-3'],
+    variants: [
+      { id: 'var_12_std', name: 'Estándar', color: 'Blanco', size: '90g', stock: 60 },
+    ],
+  }
+];
+
+export const categories: Category[] = [
+  { id: 'cat_1', name: 'Rostro', productCount: 4 },
+  { id: 'cat_2', name: 'Ojos', productCount: 3 },
+  { id: 'cat_3', name: 'Labios', productCount: 2 },
+  { id: 'cat_4', name: 'Accesorios', productCount: 2 },
+  { id: 'cat_5', name: 'Cuidado de la Piel', productCount: 1 },
+];
+
+export const testimonials: Testimonial[] = [
+    {
+        id: 'test_1',
+        name: 'Laura G.',
+        location: 'Madrid, ES',
+        quote: 'La paleta de sombras "Sunset Dream" es increíble. Los colores son muy pigmentados y se difuminan como un sueño. ¡La uso todos los días!',
+        imageId: 'testimonial-1'
+    },
+    {
+        id: 'test_2',
+        name: 'Carlos M.',
+        location: 'Ciudad de México, MX',
+        quote: 'Compré el set de brochas y la calidad es profesional. Hacen que la aplicación del maquillaje sea mucho más fácil y el resultado es impecable. ¡Muy recomendado!',
+        imageId: 'testimonial-2'
+    },
+    {
+        id: 'test_3',
+        name: 'Sofia R.',
+        location: 'Buenos Aires, AR',
+        quote: '¡Estoy enamorada del labial Velvet Kiss! El color dura horas y no siento los labios secos. Ya he pedido dos tonos más. El envío fue súper rápido.',
+        imageId: 'testimonial-3'
+    }
+];
+
+export const dealOfTheDayProduct: Product = {
+    id: 'prod_deal',
+    name: 'Kit "Glow Up" Edición Limitada',
+    description: 'Consigue el look radiante definitivo con nuestro kit exclusivo. Incluye un iluminador, un colorete en crema y un brillo de labios en nuestros tonos más vendidos.',
+    category: 'Kits',
+    brand: 'Belleza Radiante',
+    price: 75.00,
+    salePrice: 49.99,
+    rating: 4.9,
+    reviewCount: 112,
+    imageIds: ['product-8'],
+     variants: [
+      { id: 'var_deal_1', name: 'Talla Única', color: 'Multicolor', size: 'Kit', stock: 25 },
+    ],
+}

@@ -1,0 +1,448 @@
+{
+  "entities": {
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the e-commerce platform.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "The user's full name."
+        },
+        "email": {
+          "type": "string",
+          "description": "The user's email address.",
+          "format": "email"
+        },
+        "addressIds": {
+          "type": "array",
+          "description": "References to Address entities. (Relationship: User 1:N Address)",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "email"
+      ]
+    },
+    "Address": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Address",
+      "type": "object",
+      "description": "Represents a user's address.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the address entity."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Address)"
+        },
+        "street": {
+          "type": "string",
+          "description": "The street address."
+        },
+        "city": {
+          "type": "string",
+          "description": "The city."
+        },
+        "state": {
+          "type": "string",
+          "description": "The state."
+        },
+        "zipCode": {
+          "type": "string",
+          "description": "The zip code."
+        },
+        "country": {
+          "type": "string",
+          "description": "The country."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "street",
+        "city",
+        "state",
+        "zipCode",
+        "country"
+      ]
+    },
+    "Product": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Product",
+      "type": "object",
+      "description": "Represents a product in the e-commerce store.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the product entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the product."
+        },
+        "description": {
+          "type": "string",
+          "description": "A detailed description of the product."
+        },
+        "categoryId": {
+          "type": "string",
+          "description": "Reference to Category. (Relationship: Category 1:N Product)"
+        },
+        "brand": {
+          "type": "string",
+          "description": "The brand of the product."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "categoryId",
+        "brand"
+      ]
+    },
+    "ProductVariant": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ProductVariant",
+      "type": "object",
+      "description": "Represents a specific variant of a product (e.g., size, color).",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the product variant entity."
+        },
+        "productId": {
+          "type": "string",
+          "description": "Reference to Product. (Relationship: Product 1:N ProductVariant)"
+        },
+        "variantName": {
+          "type": "string",
+          "description": "The name of the variant (e.g., 'Red - Size M')."
+        },
+        "price": {
+          "type": "number",
+          "description": "The price of the product variant."
+        },
+        "offerPrice": {
+          "type": "number",
+          "description": "The discounted price of the product variant, if applicable."
+        },
+        "stock": {
+          "type": "number",
+          "description": "The current stock level of the product variant."
+        },
+        "imageUrls": {
+          "type": "array",
+          "description": "URLs of images for this product variant.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "color": {
+          "type": "string",
+          "description": "The color of the product variant."
+        }
+      },
+      "required": [
+        "id",
+        "productId",
+        "variantName",
+        "price",
+        "stock",
+        "imageUrls"
+      ]
+    },
+    "Category": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Category",
+      "type": "object",
+      "description": "Represents a product category.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the category entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the category."
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ]
+    },
+    "Order": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Order",
+      "type": "object",
+      "description": "Represents a customer order.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the order entity."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Order)"
+        },
+        "date": {
+          "type": "string",
+          "description": "The date the order was placed.",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "description": "The status of the order (e.g., Pending, Paid, Shipped)."
+        },
+        "total": {
+          "type": "number",
+          "description": "The total amount of the order."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "date",
+        "status",
+        "total"
+      ]
+    },
+    "OrderItem": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "OrderItem",
+      "type": "object",
+      "description": "Represents an item within an order.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the order item entity."
+        },
+        "orderId": {
+          "type": "string",
+          "description": "Reference to Order. (Relationship: Order 1:N OrderItem)"
+        },
+        "productVariantId": {
+          "type": "string",
+          "description": "Reference to ProductVariant. (Relationship: ProductVariant 1:N OrderItem)"
+        },
+        "quantity": {
+          "type": "number",
+          "description": "The quantity of the product variant in the order item."
+        },
+        "unitPrice": {
+          "type": "number",
+          "description": "The unit price of the product variant at the time of the order."
+        }
+      },
+      "required": [
+        "id",
+        "orderId",
+        "productVariantId",
+        "quantity",
+        "unitPrice"
+      ]
+    },
+    "Review": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Review",
+      "type": "object",
+      "description": "Represents a product review.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the review entity."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Review)"
+        },
+        "productId": {
+          "type": "string",
+          "description": "Reference to Product. (Relationship: Product 1:N Review)"
+        },
+        "rating": {
+          "type": "number",
+          "description": "The rating given by the user (1-5 stars)."
+        },
+        "comment": {
+          "type": "string",
+          "description": "The user's comment about the product."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "productId",
+        "rating",
+        "comment"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ],
+    "authorizedDomains": [
+      "localhost",
+      "belleza-de-alheli.web.app",
+      "belleza-de-alheli.firebaseapp.com",
+      "belleza-de-alheli.vercel.app",
+      "6000-firebase-studio-1762011949343.cluster-gizzoza7hzhfyxzo5d76y3flkw.cloudworkstations.dev"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "User",
+          "schema": {
+            "$ref": "#/backend/entities/User"
+          },
+          "description": "Stores user profiles.  Used for authentication and profile management.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/addresses/{addressId}",
+        "definition": {
+          "entityName": "Address",
+          "schema": {
+            "$ref": "#/backend/entities/Address"
+          },
+          "description": "Stores user addresses. Enables management of multiple addresses per user. Includes denormalized 'userId' field for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user."
+            },
+            {
+              "name": "addressId",
+              "description": "The unique identifier of the address."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/orders/{orderId}",
+        "definition": {
+          "entityName": "Order",
+          "schema": {
+            "$ref": "#/backend/entities/Order"
+          },
+          "description": "Stores user orders. Includes denormalized 'userId' field for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "The unique identifier of the user."
+            },
+            {
+              "name": "orderId",
+              "description": "The unique identifier of the order."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/products/{productId}",
+        "definition": {
+          "entityName": "Product",
+          "schema": {
+            "$ref": "#/backend/entities/Product"
+          },
+          "description": "Stores product information.",
+          "params": [
+            {
+              "name": "productId",
+              "description": "The unique identifier of the product."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/productVariants/{productVariantId}",
+        "definition": {
+          "entityName": "ProductVariant",
+          "schema": {
+            "$ref": "#/backend/entities/ProductVariant"
+          },
+          "description": "Stores product variant information (e.g., size, color).",
+          "params": [
+            {
+              "name": "productVariantId",
+              "description": "The unique identifier of the product variant."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/categories/{categoryId}",
+        "definition": {
+          "entityName": "Category",
+          "schema": {
+            "$ref": "#/backend/entities/Category"
+          },
+          "description": "Stores product categories.",
+          "params": [
+            {
+              "name": "categoryId",
+              "description": "The unique identifier of the category."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/orderItems/{orderItemId}",
+        "definition": {
+          "entityName": "OrderItem",
+          "schema": {
+            "$ref": "#/backend/entities/OrderItem"
+          },
+          "description": "Stores individual items within an order.",
+          "params": [
+            {
+              "name": "orderItemId",
+              "description": "The unique identifier of the order item."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/reviews/{reviewId}",
+        "definition": {
+          "entityName": "Review",
+          "schema": {
+            "$ref": "#/backend/entities/Review"
+          },
+          "description": "Stores product reviews. Includes denormalized 'userId' field for authorization independence.",
+          "params": [
+            {
+              "name": "reviewId",
+              "description": "The unique identifier of the review."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore structure is designed to address the 'auth/unauthorized-domain' Firebase error, which typically arises from domain mismatch issues during authentication. While the error itself isn't directly related to the database structure, ensuring proper user authentication and data access control requires a secure and well-organized database.\n\n**Authorization Independence:** The structure prioritizes authorization independence to enable robust and easily debuggable security rules. For `User`-owned data like `Address` and `Order`, a hierarchical path-based ownership model (`/users/{userId}/addresses/{addressId}`, `/users/{userId}/orders/{orderId}`) is utilized. This structure is highly secure and simplifies ownership-based security rules, avoiding the need for complex `get()` calls in rules.\n\n**QAPs:** To support secure list operations (QAPs), data segregation is employed. Private user data is stored under the `/users/{userId}` path, allowing for simple rules to restrict access to only the authenticated user. Publicly accessible data, such as product catalogs, is stored in separate collections (`/products`, `/categories`), enabling list operations with appropriate filters applied in the rules.\n\n**Denormalization Strategy:** For entities like `Review`, the `userId` is denormalized to allow querying reviews by user. For `Address`, the `userId` field ensures a clear link back to the owning user.  The structure enforces clear ownership and access control, facilitating secure and efficient data retrieval and management.\n\nThis design supports core app features like user authentication, product catalog browsing, shopping cart management, and order processing, while also ensuring security, scalability, and maintainability."
+  }
+}

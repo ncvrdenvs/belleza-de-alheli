@@ -1,0 +1,21 @@
+# SendGrid Configuration
+# ========================
+# Agrega estas líneas a tu archivo .env.local
+
+SENDGRID_API_KEY=YOUR_SENDGRID_API_KEY_HERE
+SENDGRID_FROM_EMAIL=soportebellezaalheli@gmail.com
+SENDGRID_FROM_NAME=Belleza de Alheli
+
+# ========================
+# INSTRUCCIONES:
+# 1. Copia las tres líneas de arriba (SENDGRID_API_KEY, SENDGRID_FROM_EMAIL, SENDGRID_FROM_NAME)
+# 2. Abre tu archivo .env.local en la raíz del proyecto
+# 3. Pega estas líneas al final del archivo
+# 4. Guarda el archivo
+# 5. Reinicia el servidor (npm run dev)
+# ========================
+
+# IMPORTANTE: 
+# - El email (SENDGRID_FROM_EMAIL) debe estar verificado en SendGrid
+# - Nunca subas este archivo a GitHub (ya está en .gitignore)
+# - El plan gratuito permite 100 emails por día
